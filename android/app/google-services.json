@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "566655489124",
+    "project_id": "oneapp-mynotes",
+    "storage_bucket": "oneapp-mynotes.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:566655489124:android:79ff66f315bf5e5f743b71",
+        "android_client_info": {
+          "package_name": "com.example.one_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCtqbcA2lX0ptYLz_DXhoOHqrjbzT693oM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
